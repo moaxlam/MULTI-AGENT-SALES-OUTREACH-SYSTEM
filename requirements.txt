@@ -1,0 +1,5 @@
+Resend
+openai router
+Agents
+python-dotenv
+requests
